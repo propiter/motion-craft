@@ -1,0 +1,26 @@
+{
+  "name": "motion-craft",
+  "description": "Web animation & motion-design intelligence. Two modes: BUILD (pick the right tool — CSS, @starting-style, View Transitions, Motion/Framer Motion, GSAP+ScrollTrigger, Lottie — and ship it with craft) and REVIEW (audit existing motion against a Smell · Fix · Why checklist, optionally with the bundled scanner). Actions: animate, add motion, transition, micro-interaction, hover, press, scroll reveal, page/route transition, review/fix/improve animation. Topics: easing curves, cubic-bezier, spring physics, duration, stagger, parallax, drag/gesture, prefers-reduced-motion, 60fps, GPU compositing, performance, accessibility. Frameworks: React, Next.js, Vue, Svelte, Astro, vanilla CSS/JS.",
+  "version": "2.1.0",
+  "author": {
+    "name": "propiter"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "animation",
+    "motion",
+    "ui",
+    "ux",
+    "framer-motion",
+    "gsap",
+    "view-transitions",
+    "lottie",
+    "easing",
+    "micro-interactions",
+    "accessibility",
+    "performance"
+  ],
+  "skills": [
+    "./skills/motion-craft"
+  ]
+}

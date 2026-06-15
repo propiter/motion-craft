@@ -1,0 +1,36 @@
+{
+  "name": "motion-craft",
+  "id": "motion-craft",
+  "owner": {
+    "name": "propiter"
+  },
+  "metadata": {
+    "description": "Web animation & motion-design skill — pick the right tool and ship motion with craft, 60fps, and accessibility; plus a Review mode that audits existing animations.",
+    "version": "2.1.0"
+  },
+  "plugins": [
+    {
+      "name": "motion-craft",
+      "source": "./",
+      "description": "Pick the right web-animation tool (CSS → View Transitions → Motion → GSAP, plus Lottie) and ship it with craft — correct easing, sub-300ms timing, springs, GPU-only performance, and a non-negotiable prefers-reduced-motion floor. Includes a Review mode and a dependency-free motion scanner.",
+      "version": "2.1.0",
+      "author": {
+        "name": "propiter"
+      },
+      "keywords": [
+        "animation",
+        "motion",
+        "framer-motion",
+        "gsap",
+        "view-transitions",
+        "lottie",
+        "easing",
+        "micro-interactions",
+        "accessibility",
+        "performance"
+      ],
+      "category": "design",
+      "strict": false
+    }
+  ]
+}
